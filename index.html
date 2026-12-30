@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Binisha Lamichhane | Portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* Basic Page Setup */
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Inter", Arial, sans-serif;
+        background-color: #f5f3fa;
+        color: #2b2d42;
+        line-height: 1.7;
+      }
+
+      /* Navigation Bar */
+      nav {
+        background-color: #ffffff;
+        padding: 16px 20px;
+        text-align: center;
+        border-bottom: 2px solid #efeaf8;
+        position: sticky;
+        top: 0;
+      }
+
+      nav a {
+        color: #4a2a7a;
+        text-decoration: none;
+        font-weight: 600;
+        margin: 0 18px;
+        font-size: 16px;
+      }
+
+      nav a:hover {
+        color: #c23b72;
+      }
+
+      /* Main Page Container */
+      .container {
+        max-width: 850px;
+        margin: 0 auto;
+        padding: 30px 20px;
+      }
+
+      /* Hero / Top Profile Card */
+      header {
+        background-color: #ffffff;
+        border-radius: 16px;
+        padding: 40px 30px;
+        margin-bottom: 28px;
+        box-shadow: 0 8px 24px rgba(74, 42, 122, 0.08);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 35px;
+        flex-wrap: wrap;
+        border-top: 6px solid #4a2a7a;
+      }
+
+      .photo {
+        width: 160px;
+        height: 160px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 5px solid #c23b72;
+        box-shadow: 0 6px 18px rgba(194, 59, 114, 0.25);
+      }
+
+      .hero-text {
+        max-width: 480px;
+      }
+
+      .tag {
+        display: inline-block;
+        background-color: #fcebf2;
+        color: #c23b72;
+        font-size: 13px;
+        font-weight: 600;
+        padding: 5px 12px;
+        border-radius: 20px;
+        margin-bottom: 10px;
+      }
+
+      h1 {
+        font-family: "Playfair Display", Georgia, serif;
+        color: #4a2a7a;
+        font-size: 38px;
+        margin: 0 0 8px 0;
+        line-height: 1.2;
+      }
+
+      .subtitle {
+        color: #5c6078;
+        font-size: 17px;
+        margin: 0 0 20px 0;
+      }
+
+      .btn {
+        display: inline-block;
+        background-color: #4a2a7a;
+        color: #ffffff;
+        text-decoration: none;
+        padding: 10px 22px;
+        border-radius: 25px;
+        font-weight: 600;
+        font-size: 14px;
+        margin-right: 10px;
+      }
+
+      .btn:hover {
+        background-color: #c23b72;
+      }
+
+      .btn-outline {
+        display: inline-block;
+        background-color: #ffffff;
+        color: #4a2a7a;
+        border: 2px solid #4a2a7a;
+        text-decoration: none;
+        padding: 8px 20px;
+        border-radius: 25px;
+        font-weight: 600;
+        font-size: 14px;
+      }
+
+      .btn-outline:hover {
+        border-color: #c23b72;
+        color: #c23b72;
+      }
+
+      /* Content Sections */
+      section {
+        background-color: #ffffff;
+        border-radius: 16px;
+        padding: 32px;
+        margin-bottom: 24px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+      }
+
+      h2 {
+        font-family: "Playfair Display", Georgia, serif;
+        color: #4a2a7a;
+        font-size: 26px;
+        margin-top: 0;
+        margin-bottom: 14px;
+        border-bottom: 2px solid #f2edf9;
+        padding-bottom: 8px;
+      }
+
+      p {
+        margin-top: 0;
+        font-size: 16px;
+      }
+
+      /* Interests & Learning Cards */
+      .skills-box {
+        display: flex;
+        gap: 18px;
+        flex-wrap: wrap;
+        margin-top: 18px;
+      }
+
+      .skill-card {
+        flex: 1;
+        min-width: 200px;
+        background-color: #faf8fe;
+        border: 1px solid #ece6f7;
+        border-top: 4px solid #c23b72;
+        border-radius: 12px;
+        padding: 20px;
+      }
+
+      .skill-card h3 {
+        color: #4a2a7a;
+        margin: 0 0 8px 0;
+        font-size: 18px;
+      }
+
+      .skill-card p {
+        color: #5c6078;
+        font-size: 14px;
+        margin: 0;
+      }
+
+      /* Goal Box */
+      .goal-box {
+        background-color: #faf8fe;
+        border-left: 5px solid #c23b72;
+        padding: 18px 22px;
+        border-radius: 8px;
+        font-size: 17px;
+      }
+
+      /* Footer */
+      footer {
+        text-align: center;
+        padding: 28px 20px;
+        color: #5c6078;
+      }
+
+      .motto {
+        font-family: "Playfair Display", Georgia, serif;
+        font-size: 20px;
+        color: #4a2a7a;
+        margin-bottom: 8px;
+      }
+
+      footer a {
+        color: #c23b72;
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      footer a:hover {
+        text-decoration: underline;
+      }
+
+      /* Mobile Friendly */
+      @media (max-width: 600px) {
+        header {
+          text-align: center;
+          padding: 30px 20px;
+        }
+
+        h1 {
+          font-size: 30px;
+        }
+
+        nav a {
+          margin: 0 10px;
+          font-size: 15px;
+        }
+
+        section {
+          padding: 24px 20px;
+        }
+      }
+    </style>
+  </head>
+  <body id="top">
+    <!-- Navigation Bar -->
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Interests</a>
+      <a href="#goal">Goal</a>
+    </nav>
+
+    <div class="container">
+      <!-- Profile Header -->
+      <header>
+        <img
+          class="photo"
+         src="me.jpg" 
+         alt="Binisha Lamichhane"
+        />
+
+        <div class="hero-text">
+          <span class="tag">Personal Portfolio</span>
+          <h1>Binisha Lamichhane</h1>
+          <p class="subtitle">Student, dancer, and future teacher</p>
+          <a class="btn" href="#about">About Me</a>
+          <a class="btn-outline" href="#goal">My Goal</a>
+        </div>
+      </header>
+
+      <!-- About Section -->
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          I am a school student who loves dancing and learning. Dancing helps me
+          express my feelings and makes me feel happy, confident, and free.
+        </p>
+      </section>
+
+      <!-- Interests Section -->
+      <section id="skills">
+        <h2>Interests and Learning</h2>
+        <div class="skills-box">
+          <div class="skill-card">
+            <h3>Dancing</h3>
+            <p>Expressing my feelings with joy, rhythm, and confidence.</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>HTML</h3>
+            <p>Learning how to create clean and structured web pages.</p>
+          </div>
+
+          <div class="skill-card">
+            <h3>CSS</h3>
+            <p>Styling websites with nice colors, fonts, and layouts.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Goal Section -->
+      <section id="goal">
+        <h2>My Goal</h2>
+        <div class="goal-box">
+          I want to become a good and responsible teacher, share my knowledge,
+          and guide and inspire students to achieve their dreams.
+        </div>
+      </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="motto">"Dream big, work hard, and shine."</div>
+      <p>Binisha Lamichhane &bull; <a href="#top">Back to Top</a></p>
+    </footer>
+  </body>
+</html>
